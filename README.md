@@ -1,8 +1,10 @@
 ### Hi, I'm Ibrahim 👋
 
-Cloud / infrastructure engineer. I design, build and run production platforms on AWS and
-Kubernetes, with infrastructure as code, automated pipelines, and a focus on security,
-reliability and cost.
+Senior Cloud & DevOps Engineer with 12+ years in software engineering, Linux and cloud
+infrastructure. I design, build and run production platforms on AWS and Kubernetes, with
+infrastructure as code, automated pipelines, and a focus on security, reliability and cost.
+
+📄 **CV:** [albarki.github.io/resume](https://albarki.github.io/resume/) ([source](https://github.com/albarki/resume))
 
 #### 💼 Where my work lives
 
@@ -13,7 +15,7 @@ activity. The code stays private.
 | Company | GitHub account |
 | --- | --- |
 | [Multilogin](https://multilogin.com) | [@ibrahim-albarki-multilogin](https://github.com/ibrahim-albarki-multilogin) |
-| Rubikal | [@ialbarki-rubikal](https://github.com/ialbarki-rubikal) |
+| [Endless Studios](https://endlessstudios.com/) | [@ialbarki-rubikal](https://github.com/ialbarki-rubikal) |
 
 Personal projects and experiments are here on **@albarki**.
 
@@ -45,3 +47,4 @@ Personal projects and experiments are here on **@albarki**.
 #### 📫 Contact
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ibrahimalbarki-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ibrahimalbarki/)
+[![CV](https://img.shields.io/badge/CV-albarki.github.io%2Fresume-222222?logo=readdotcv&logoColor=white)](https://albarki.github.io/resume/)
