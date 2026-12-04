@@ -40,3 +40,7 @@ Things I work on there:
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?logo=prometheus&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?logo=gnubash&logoColor=white)
+
+#### 📫 Contact
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-ibrahimalbarki-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ibrahimalbarki/)
