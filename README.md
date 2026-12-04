@@ -1,30 +1,31 @@
 ### Hi, I'm Ibrahim 👋
 
-Cloud / infrastructure engineer. I build and run production platforms on AWS and Kubernetes,
-with everything in code and every change going through a pipeline.
+Cloud / infrastructure engineer. I design, build and run production platforms on AWS and
+Kubernetes, with infrastructure as code, automated pipelines, and a focus on security,
+reliability and cost.
 
-#### 💼 Day job
+#### 💼 Where my work lives
 
-I'm on the infrastructure team at **[Multilogin](https://multilogin.com)**. That work lives in
-private repositories under my work account:
+Most of my day-to-day work is in private company repositories, each under a separate work
+account. Those profiles include private contributions, so their graphs show the real
+activity. The code stays private.
 
-➡️ **[@ibrahim-albarki-multilogin](https://github.com/ibrahim-albarki-multilogin)**. Its
-contribution graph includes private contributions, so it shows my day-to-day activity. The
-code itself stays private.
+| Company | GitHub account |
+| --- | --- |
+| [Multilogin](https://multilogin.com) | [@ibrahim-albarki-multilogin](https://github.com/ibrahim-albarki-multilogin) |
+| Rubikal | [@ialbarki-rubikal](https://github.com/ialbarki-rubikal) |
 
-Things I work on there:
+Personal projects and experiments are here on **@albarki**.
 
-- **Infrastructure as Code**: Terraform modules and per-environment leaves for AWS (IAM,
-  Cognito, SQS, Lambda, RDS, S3, SES), applied through gated GitHub Actions pipelines
-- **Kubernetes**: Amazon EKS clusters and upgrades, GitOps with Argo CD, Helm, Kyverno pod
-  security policies, External Secrets with SSM
-- **Identity & access**: Cognito user pools and Lambda triggers, OIDC/SSO (dex, IAM Identity
-  Center), IRSA least-privilege roles
-- **Edge & security**: Cloudflare (WAF, Turnstile, Access, Workers), TLS certificate
-  lifecycle, incident response
-- **Observability & reliability**: Prometheus, Grafana, ELK, BetterStack synthetic monitoring
-  and on-call
-- **FinOps**: AWS cost analysis, rightsizing, and decommissioning of legacy stacks
+#### 🧰 What I do
+
+- **Infrastructure as Code**: Terraform, reusable modules, gated CI/CD pipelines
+- **Kubernetes & GitOps**: EKS, Argo CD, Helm, policy-as-code, secrets management
+- **Cloud**: AWS (IAM, networking, serverless, databases, messaging, storage)
+- **Identity & security**: SSO/OIDC, least-privilege access, WAF/edge protection, TLS,
+  incident response
+- **Observability & reliability**: metrics, logging, synthetic monitoring, on-call
+- **FinOps**: cost analysis, rightsizing, decommissioning legacy systems
 
 #### 🛠️ Toolbox
 
